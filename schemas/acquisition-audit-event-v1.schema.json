@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"AcquisitionAuditEvent/1","type":"object","required":["sequence","previous_digest","event","digest"],"properties":{"sequence":{"type":"integer","minimum":1},"previous_digest":{"type":"string","pattern":"^[0-9a-f]{64}$"},"event":{"type":"object"},"digest":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}

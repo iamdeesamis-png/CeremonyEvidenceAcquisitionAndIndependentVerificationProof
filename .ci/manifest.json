@@ -1,0 +1,36 @@
+{
+  "name": "CeremonyEvidenceAcquisitionAndIndependentVerificationProof offline CI",
+  "version": 1,
+  "runtime": "Python standard library",
+  "network": false,
+  "package_install": false,
+  "execution_enabled": false,
+  "upstream_write": false,
+  "deployment": false,
+  "source_ledger": "Repo38 read-only",
+  "required_live_state": {
+    "ledger_total": 151,
+    "submitted": 0,
+    "accepted_live": 0,
+    "accepted_synthetic": 0,
+    "remaining": 151,
+    "verdict": "NO_GO",
+    "production": "BLOCKED_L0"
+  },
+  "synthetic_simulation": {
+    "accepted_synthetic": 151,
+    "accepted_live": 0,
+    "audit_events": 604,
+    "production": "BLOCKED_L0",
+    "ceremony_effect": "NONE"
+  },
+  "commands": [
+    "python3 -m compileall -q cpp tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m cpp initialize",
+    "python3 -m cpp dashboard",
+    "python3 -m cpp live-evaluate",
+    "python3 -m cpp simulate",
+    "python3 -m cpp verify-audit"
+  ]
+}

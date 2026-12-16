@@ -1,0 +1,38 @@
+{
+  "dashboard": {
+    "accepted_live": 0,
+    "accepted_synthetic": 0,
+    "audit_events": 0,
+    "intake_total": 0,
+    "ledger_total": 151,
+    "remaining_live": 151,
+    "state_counts": {
+      "ACCEPTED": 0,
+      "AUTHENTICITY_CHECKED": 0,
+      "INDEPENDENTLY_VERIFIED": 0,
+      "REJECTED": 0,
+      "SUBMITTED": 0
+    },
+    "unsubmitted": 151
+  },
+  "ledger_validation": {
+    "errors": [],
+    "total": 151,
+    "valid": true
+  },
+  "live": {
+    "accepted_live": 0,
+    "accepted_synthetic": 0,
+    "authenticity_checked": 0,
+    "ceremony": "NO_GO_UNCHANGED",
+    "execution_enabled": false,
+    "independently_verified": 0,
+    "ledger_total": 151,
+    "production": "BLOCKED_L0",
+    "rejected": 0,
+    "remaining": 151,
+    "schema": "CeremonyEvidenceAcquisitionLiveEvaluation/1",
+    "submitted": 0,
+    "verdict": "NO_GO"
+  }
+}
